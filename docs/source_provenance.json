@@ -1,0 +1,152 @@
+[
+  {
+    "path": "notebooks/CiteWeigh_ACL_OCL.ipynb",
+    "source_file": "UseGate-LCR_v6.ipynb",
+    "source_sha256": "38c4e81c91dfe37cd89e29d9beb3728789dfd1c562dbdf4acbd509fe12ee2d85",
+    "transform": "public copy; display titles, remove session metadata/widget state, safe test flag & export repair for model notebooks; historical stream output retained"
+  },
+  {
+    "path": "notebooks/CiteWeigh_RefSeer.ipynb",
+    "source_file": "UseGate-LCR_RefSeer_Pure.ipynb",
+    "source_sha256": "d2905099fe16a0b699498e142657e422c98c42f4611dde8d19a19441935fe381",
+    "transform": "public copy; display titles, remove session metadata/widget state, safe test flag & export repair for model notebooks; historical stream output retained"
+  },
+  {
+    "path": "notebooks/CiteWeigh_Baselines.ipynb",
+    "source_file": "baseline_notebook.ipynb",
+    "source_sha256": "3b5f7ca5552ef53fc7c8309b23d11458b13dac47a3018663fea6184ffa13f5f3",
+    "transform": "public copy; display titles, remove session metadata/widget state, safe test flag & export repair for model notebooks; historical stream output retained"
+  },
+  {
+    "path": "results/acl_ocl/locked_summary.json",
+    "source_file": "locked_2021_test_summary_pct100.txt",
+    "source_sha256": "46a2fddcd02237aab7664b9a8f581ec15620db38d532efdd35a8f2ebdb3d00c1",
+    "transform": "complete top-level JSON fields only; explicit status/year metadata"
+  },
+  {
+    "path": "results/refseer/locked_summary.json",
+    "source_file": "locked_2013_test_summary_refseer_pure_70k.txt",
+    "source_sha256": "677f4986c6c1b36b4d4103fe3b44cb5444eb5b087793f55554fc9afe1b901fef",
+    "transform": "complete top-level JSON fields only; explicit status/year metadata"
+  },
+  {
+    "source_file": "UseGate-LCR_RefSeer_Pure.ipynb",
+    "source_sha256": "d2905099fe16a0b699498e142657e422c98c42f4611dde8d19a19441935fe381",
+    "size_bytes": 164870
+  },
+  {
+    "source_file": "UseGate-LCR_v6.ipynb",
+    "source_sha256": "38c4e81c91dfe37cd89e29d9beb3728789dfd1c562dbdf4acbd509fe12ee2d85",
+    "size_bytes": 357063
+  },
+  {
+    "source_file": "baseline_bm25_qwen3_emb06b_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "471f14de38ead15388141eef46b0bfad1759f0774b5b35b8420941796e896237",
+    "size_bytes": 67442
+  },
+  {
+    "source_file": "baseline_bm25_qwen3_reranker06b_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "a57543427d994215af6b1d195818f03067cd63b098caff362bf20b0db12222df",
+    "size_bytes": 68455
+  },
+  {
+    "source_file": "baseline_bm25_qwen3_reranker06b_refseer_pure_70k_test_2013.json",
+    "source_sha256": "8189067586a750b8f0c8a249a501ae8ff7623d9412282c24cd69bb69b2595122",
+    "size_bytes": 803
+  },
+  {
+    "source_file": "baseline_notebook.ipynb",
+    "source_sha256": "3b5f7ca5552ef53fc7c8309b23d11458b13dac47a3018663fea6184ffa13f5f3",
+    "size_bytes": 413831
+  },
+  {
+    "source_file": "baseline_qwen3_emb06b_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "99609c4073b0494d8352742d71b11dc647b06a63ee2e89a438e8c3f767205d56",
+    "size_bytes": 67165
+  },
+  {
+    "source_file": "baseline_saa_duallcr_ce_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "beb8e7559e07ba16afc41dae7f29655c817840d7db1546ded2905c96819c5f23",
+    "size_bytes": 67329
+  },
+  {
+    "source_file": "baseline_saa_duallcr_ce_refseer_pure_70k_test_2013.json",
+    "source_sha256": "9e39fbe0eae3b5b092a9c5790657d905e9c19705b89f7d0ab58b1ba58f4b33d5",
+    "size_bytes": 586
+  },
+  {
+    "source_file": "baseline_saa_duallcr_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "fa74c862e3a107a42b7deea6d25b6196617ba1a57262be9e1bdd194fa5b4a863",
+    "size_bytes": 67349
+  },
+  {
+    "source_file": "baseline_saa_duallcr_refseer_pure_70k_test_2013.json",
+    "source_sha256": "93bef78ed3bf6689e3e3c8968f2606faa8a9bbe8300df2a0b29c1aaf6ef8f8d4",
+    "size_bytes": 283
+  },
+  {
+    "source_file": "baseline_specter2_ce_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "04c39708ebd7c4006f1c116aa1289e04db3b165519fc4c7ea3ddab2c9ff4c6d2",
+    "size_bytes": 63822
+  },
+  {
+    "source_file": "baseline_specter2_ce_refseer_pure_70k_test_2013.json",
+    "source_sha256": "111f732df8ba34e4fd2906def228c855f9d7a0ed5125bf88b19e04044251c5d2",
+    "size_bytes": 584
+  },
+  {
+    "source_file": "baseline_specter2_refseer_pure_70k_test_2013.csv",
+    "source_sha256": "a59a767367db4b3a3e1d6c624b8c5133ad82b2cea1c501fab45728eaf7c24be3",
+    "size_bytes": 64130
+  },
+  {
+    "source_file": "locked_2013_test_summary_refseer_pure_70k.txt",
+    "source_sha256": "677f4986c6c1b36b4d4103fe3b44cb5444eb5b087793f55554fc9afe1b901fef",
+    "size_bytes": 7551
+  },
+  {
+    "source_file": "locked_2021_test_summary_pct100.txt",
+    "source_sha256": "46a2fddcd02237aab7664b9a8f581ec15620db38d532efdd35a8f2ebdb3d00c1",
+    "size_bytes": 7740
+  },
+  {
+    "source_file": "pilot_v6_summary_pct100.txt",
+    "source_sha256": "8bc0713ec36e8223865ed51452fa36ccd17ac59a0935d5c116f9e443587a87c3",
+    "size_bytes": 4034
+  },
+  {
+    "source_file": "pilot_v6_summary_refseer_pure_70k.txt",
+    "source_sha256": "d027aebee1dc5ef524cbd12fabb62bbfbacfde2c8d47ab203e841a795112df0a",
+    "size_bytes": 4191
+  },
+  {
+    "source_file": "v6_cal_params_pct100.json",
+    "source_sha256": "6657a26a49c19562b35f222451e695f1e24ab3b69792b59c1dccb4c2e10a7335",
+    "size_bytes": 500
+  },
+  {
+    "source_file": "v6_cal_params_refseer_pure_70k.json",
+    "source_sha256": "1630a69df6207228b260b152697b3e7a72e16b418e9f91c1d8f4af542a59c9d2",
+    "size_bytes": 570
+  },
+  {
+    "source_file": "v6_eta_params_pct100.json",
+    "source_sha256": "157008d8347ae610f813570fa2b654ac5c261c53123a696e7d634f4a71a40b2c",
+    "size_bytes": 402
+  },
+  {
+    "source_file": "v6_eta_params_refseer_pure_70k.json",
+    "source_sha256": "d0a0c6e673b54c46579c8d3b1c01d5273e054338390131b777d7f0e07b1d1102",
+    "size_bytes": 406
+  },
+  {
+    "source_file": "v6_splits_manifest_pct100.npz",
+    "source_sha256": "f49193b0e2896ae2d5a52f8a281a59a3e8aeebec02d3bb76441bddeae1610add",
+    "size_bytes": 111916
+  },
+  {
+    "source_file": "v6_splits_manifest_refseer_pure_70k.npz",
+    "source_sha256": "aa32ac5a09b5d33261e70e6def90c0c7133fe151bd4cdcc5563847bf6c1c9419",
+    "size_bytes": 112148
+  }
+]

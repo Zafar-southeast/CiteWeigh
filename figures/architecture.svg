@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 2080 1276" width="180mm" height="110.4231mm" role="img" aria-labelledby="figTitle figDescription">
+<title id="figTitle">CiteWeigh — local citation recommendation</title><desc id="figDescription">The masked query and prior paper evidence produce three independently retrieved lists. After deduplication, each paper has a calibrated content score and an optional gated, pool-centered history adjustment. The 30 highest-ranked papers are reranked by adding a cross-encoder score to the fused score. Lower ranks retain their order. Repeated q, p and H markers identify the same query, paper and historical sources.</desc>
+<defs>
+<marker id="arr-173754" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#173754"/></marker>
+<marker id="arr-223F5C" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#223F5C"/></marker>
+<marker id="arr-145E9F" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#145E9F"/></marker>
+<marker id="arr-007165" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#007165"/></marker>
+<marker id="arr-694699" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#694699"/></marker>
+<marker id="arr-985211" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#985211"/></marker>
+<marker id="arr-122C45" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#122C45"/></marker>
+<marker id="arr-138477" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#138477"/></marker>
+<marker id="arr-364F63" viewBox="0 0 16 16" markerWidth="15" markerHeight="15" refX="14.5" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16L2.7 8Z" fill="#364F63"/></marker>
+</defs>
+<rect x="0" y="0" width="2080" height="1276" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0" />
+<g id="stage1" inkscape:label="1 • Inputs and encoding" data-part="stage1">
+<g id="header-inputs" inkscape:label="Inputs &amp; encoding" data-part="header-inputs">
+<rect x="16" y="12" width="453" height="79" rx="14" fill="#173754" stroke="none" stroke-width="0" />
+<circle cx="58" cy="51.5" r="23.5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text id="tx-1" x="58" y="62" text-anchor="middle" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >1</text>
+<text id="tx-2" x="96" y="63" text-anchor="start" font-size="36" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >Inputs &amp; encoding</text>
+</g>
+<g id="paper-features" inkscape:label="Eligible candidate content" data-part="paper-features">
+<rect x="16" y="112" width="453" height="330" rx="15" fill="#ECF5FC" stroke="#2C74AE" stroke-width="2.5" />
+<g id="icon-paper-stack" inkscape:label="papers" data-part="icon-paper-stack">
+<g transform="translate(39,137) scale(1.025)">
+<rect x="21" y="5" width="48" height="59" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="3.2" />
+<rect x="14" y="12" width="48" height="59" rx="6" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<rect x="7" y="19" width="48" height="56" rx="6" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<rect x="15" y="28" width="31" height="8" rx="2" fill="#145E9F" stroke="#145E9F" stroke-width="0.5" />
+<path d="M16 45L46 45" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M16 54L46 54" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M16 63L35 63" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-3" x="140" y="166" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Candidate paper</text>
+<rect x="408" y="137" width="40" height="40" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.25" />
+<text id="tx-4" x="428" y="165.6" text-anchor="middle" font-size="28.799999999999997" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#145E9F" font-style="italic">p</text>
+<text id="tx-5" x="140" y="204" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Published before Y</text>
+<path d="M39 232L446 232" stroke="#98BCD8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-6" x="41" y="276" text-anchor="start" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#122C45" >Title and abstract</text>
+<g id="wire-paper-to-encoder" inkscape:label="Title and abstract → mCTRL content encoder"><title>Title and abstract → mCTRL content encoder</title>
+<path d="M47 292V329L72 329" stroke="#145E9F" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<text id="tx-7" x="82" y="338" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >mCTRL content encoder</text>
+<text id="tx-8" x="82" y="373" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Generic and role-specific</text>
+<text id="tx-9" x="82" y="404" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >paper vectors</text>
+</g>
+<g id="query-features" inkscape:label="Query text, intent, and embeddings" data-part="query-features">
+<rect x="16" y="466" width="453" height="352" rx="15" fill="#F5F0FB" stroke="#694699" stroke-width="2.5" />
+<g id="icon-masked-draft" inkscape:label="query" data-part="icon-masked-draft">
+<g transform="translate(40,489) scale(0.9875)">
+<path d="M13 4H49L65 20V70Q65 76 59 76H13Q7 76 7 70V10Q7 4 13 4Z" stroke="#694699" stroke-width="3.4" fill="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M49 5V20H64" stroke="#694699" stroke-width="3.4" fill="#E0D2F3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 19L37 19" stroke="#694699" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 31L54 31" stroke="#694699" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M17 59L48 59" stroke="#694699" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="15" y="39" width="60" height="12" rx="3" fill="#E0D2F3" stroke="#694699" stroke-width="2.8" />
+<path d="M19 49L25 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M28 49L34 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M37 49L43 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 49L52 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 49L61 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M64 49L70 41" stroke="#694699" stroke-width="2.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-10" x="140" y="518" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#694699" >Citation query</text>
+<circle cx="428" cy="509" r="20" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-11" x="428" y="517.6" text-anchor="middle" font-size="28.799999999999997" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-12" x="140" y="557" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Manuscript year Y</text>
+<text id="tx-13" x="41" y="606" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Masked window and section,</text>
+<text id="tx-14" x="41" y="638" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >source title and abstract</text>
+<path d="M40 659L446 659" stroke="#B6A0D6" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="icon-frozen" inkscape:label="snow" data-part="icon-frozen">
+<g transform="translate(40,676) scale(0.3875)">
+<g transform="rotate(0 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(60 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(120 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(180 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(240 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="rotate(300 40 40)">
+<path d="M40 40L40 4" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M29 13L40 23L51 13" stroke="#694699" stroke-width="4.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+</g>
+<text id="tx-15" x="82" y="701" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#694699" >Frozen SciBERT classifier</text>
+<text id="tx-16" x="41" y="742" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Background · Method · Comparison</text>
+<text id="tx-17" x="41" y="788" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#122C45" >mCTRL and history query heads</text>
+</g>
+<g id="prior-use" inkscape:label="Historical profiles and pre-backoff features" data-part="prior-use">
+<rect x="16" y="842" width="453" height="418" rx="15" fill="#EAF7F4" stroke="#138477" stroke-width="2.5" />
+<g id="icon-prior-archive" inkscape:label="archive" data-part="icon-prior-archive">
+<g transform="translate(38,866) scale(1.0125)">
+<rect x="9" y="20" width="59" height="46" rx="5" fill="#FFFFFF" stroke="#007165" stroke-width="3.2" />
+<rect x="5" y="9" width="67" height="15" rx="4" fill="#EAF7F4" stroke="#007165" stroke-width="3.2" />
+<rect x="22" y="34" width="27" height="7" rx="3" fill="#EAF7F4" stroke="#007165" stroke-width="2.6" />
+<circle cx="58" cy="57" r="18" fill="#FFFFFF" stroke="#007165" stroke-width="3.5"/>
+<path d="M58 46V58L66 63" stroke="#007165" stroke-width="3.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-18" x="139" y="893" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Citing passages</text>
+<rect x="406" y="864" width="44" height="40" rx="9" fill="#EAF7F4" stroke="#007165" stroke-width="2.25" />
+<text id="tx-19" x="428" y="892.6" text-anchor="middle" font-size="28.799999999999997" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#007165" font-style="italic">H</text>
+<text id="tx-20" x="139" y="931" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Citing papers before Y</text>
+<path d="M39 958L446 958" stroke="#8FC6BD" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-21" x="41" y="999" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Encode and center contexts</text>
+<text id="tx-22" x="41" y="1036" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Group by source and role</text>
+<g id="wire-history-profiles" inkscape:label="Per-source aggregation → Role profiles with generic backoff"><title>Per-source aggregation → Role profiles with generic backoff</title>
+<path d="M47 1053V1092L72 1092" stroke="#007165" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+<text id="tx-23" x="82" y="1101" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Intent and time weighting</text>
+<text id="tx-24" x="82" y="1142" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Generic history backoff</text>
+<path d="M39 1166L446 1166" stroke="#8FC6BD" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-25" x="41" y="1205" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Measure support and consistency</text>
+<text id="tx-26" x="41" y="1239" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >before backoff</text>
+</g>
+</g>
+<g id="stage2" inkscape:label="2 • Three-channel retrieval" data-part="stage2">
+<g id="header-retrieval" inkscape:label="Parallel retrieval" data-part="header-retrieval">
+<rect x="536" y="12" width="388" height="79" rx="14" fill="#145E9F" stroke="none" stroke-width="0" />
+<circle cx="578" cy="51.5" r="23.5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text id="tx-27" x="578" y="62" text-anchor="middle" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >2</text>
+<text id="tx-28" x="616" y="63" text-anchor="start" font-size="36" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >Parallel retrieval</text>
+</g>
+<g id="dense" inkscape:label="Dense channel" data-part="dense">
+<rect x="536" y="112" width="388" height="330" rx="15" fill="#FFFFFF" stroke="#145E9F" stroke-width="2.5" />
+<g id="icon-dense" inkscape:label="dense" data-part="icon-dense">
+<g transform="translate(556,134) scale(0.9125)">
+<rect x="3" y="9" width="72" height="23" rx="6" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<rect x="3" y="48" width="72" height="23" rx="6" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<rect x="9" y="15" width="9" height="11" rx="2" fill="#694699" stroke="none" stroke-width="0" />
+<rect x="9" y="54" width="9" height="11" rx="2" fill="#145E9F" stroke="none" stroke-width="0" />
+<rect x="22" y="15" width="9" height="11" rx="2" fill="#A088C7" stroke="none" stroke-width="0" />
+<rect x="22" y="54" width="9" height="11" rx="2" fill="#2C74AE" stroke="none" stroke-width="0" />
+<rect x="35" y="15" width="9" height="11" rx="2" fill="#7554A2" stroke="none" stroke-width="0" />
+<rect x="35" y="54" width="9" height="11" rx="2" fill="#82B8DF" stroke="none" stroke-width="0" />
+<rect x="48" y="15" width="9" height="11" rx="2" fill="#C7B6DF" stroke="none" stroke-width="0" />
+<rect x="48" y="54" width="9" height="11" rx="2" fill="#A1C8E4" stroke="none" stroke-width="0" />
+<rect x="61" y="15" width="9" height="11" rx="2" fill="#694699" stroke="none" stroke-width="0" />
+<rect x="61" y="54" width="9" height="11" rx="2" fill="#145E9F" stroke="none" stroke-width="0" />
+<path d="M16 35L16 45" stroke="#145E9F" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M39 35L39 45" stroke="#145E9F" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M62 35L62 45" stroke="#145E9F" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-29" x="648" y="165" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Dense</text>
+<text id="tx-30" x="649" y="200" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Quota 45</text>
+<path d="M558 223L902 223" stroke="#98BCD8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-31" x="558" y="263" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Role-adaptive similarity</text>
+<rect x="554" y="281" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#145E9F" stroke-width="1.8" />
+<rect x="568" y="295" width="34" height="34" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.25" />
+<text id="tx-32" x="585" y="319.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#145E9F" font-style="italic">p</text>
+<text id="tx-33" x="615" y="321" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Paper vectors</text>
+<rect x="554" y="358" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#694699" stroke-width="1.8" />
+<circle cx="585" cy="389" r="17" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-34" x="585" y="396.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-35" x="615" y="398" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Query vectors + intent</text>
+</g>
+<g id="lexical" inkscape:label="BM25 channel" data-part="lexical">
+<rect x="536" y="466" width="388" height="352" rx="15" fill="#FFFFFF" stroke="#145E9F" stroke-width="2.5" />
+<g id="icon-lexical" inkscape:label="lexical" data-part="icon-lexical">
+<g transform="translate(556,488) scale(0.9125)">
+<rect x="5" y="8" width="55" height="62" rx="5" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<path d="M15 20L48 20" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M15 30L39 30" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M15 40L28 40" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M15 51L24 51" stroke="#145E9F" stroke-width="3.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="50" cy="47" r="17" fill="#ECF5FC" stroke="#145E9F" stroke-width="3.9"/>
+<path d="M62 60L75 74" stroke="#145E9F" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M42 44Q43 39 49 38" stroke="#145E9F" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-36" x="648" y="519" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >BM25</text>
+<text id="tx-37" x="649" y="554" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Quota 35</text>
+<path d="M558 577L902 577" stroke="#98BCD8" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-38" x="558" y="617" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Lexical matching</text>
+<rect x="554" y="647" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#145E9F" stroke-width="1.8" />
+<rect x="568" y="661" width="34" height="34" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.25" />
+<text id="tx-39" x="585" y="685.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#145E9F" font-style="italic">p</text>
+<text id="tx-40" x="615" y="687" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Title and abstract</text>
+<rect x="554" y="726" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#694699" stroke-width="1.8" />
+<circle cx="585" cy="757" r="17" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-41" x="585" y="764.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-42" x="615" y="766" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Masked window</text>
+</g>
+<g id="history" inkscape:label="History channel" data-part="history">
+<rect x="536" y="842" width="388" height="418" rx="15" fill="#FFFFFF" stroke="#007165" stroke-width="2.5" />
+<g id="icon-history" inkscape:label="citation" data-part="icon-history">
+<g transform="translate(556,864) scale(0.9125)">
+<path d="M11 8H59Q66 8 66 15V43Q66 50 59 50H32L16 62V50H11Q4 50 4 43V15Q4 8 11 8Z" stroke="#007165" stroke-width="3.4" fill="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M23 20q-8 3 -8 12h9v-8h-6" stroke="#007165" stroke-width="3.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M39 20q-8 3 -8 12h9v-8h-6" stroke="#007165" stroke-width="3.1" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="57" cy="55" r="19" fill="#EAF7F4" stroke="#007165" stroke-width="3.7"/>
+<path d="M57 44V55L66 60" stroke="#007165" stroke-width="3.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-43" x="648" y="895" text-anchor="start" font-size="34" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >History</text>
+<text id="tx-44" x="649" y="930" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Quota 20</text>
+<path d="M558 953L902 953" stroke="#8FC6BD" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-45" x="558" y="993" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Role-weighted cosine search</text>
+<rect x="554" y="1030" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#694699" stroke-width="1.8" />
+<circle cx="585" cy="1061" r="17" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-46" x="585" y="1068.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-47" x="615" y="1070" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >History query vectors</text>
+<rect x="554" y="1109" width="352" height="62" rx="9" fill="#FFFFFF" stroke="#007165" stroke-width="1.8" />
+<rect x="566" y="1123" width="38" height="34" rx="9" fill="#EAF7F4" stroke="#007165" stroke-width="2.25" />
+<text id="tx-48" x="585" y="1147.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#007165" font-style="italic">H</text>
+<text id="tx-49" x="615" y="1149" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Role profiles</text>
+</g>
+<text id="tx-50" x="558" y="1226" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Quotas by citation role</text>
+</g>
+<g id="channel-wires" inkscape:label="Query routing, paper content and history" data-part="channel-wires">
+<path d="M469 757H504V389" stroke="#694699" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M504 757V1061" stroke="#694699" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-q-dense" inkscape:label="Encoded query and intent → Dense query input"><title>Encoded query and intent → Dense query input</title>
+<path d="M504 389L554 389" stroke="#694699" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-694699)" />
+</g>
+<g id="wire-q-lexical" inkscape:label="Masked window → BM25 query input"><title>Masked window → BM25 query input</title>
+<path d="M504 757L554 757" stroke="#694699" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-694699)" />
+</g>
+<g id="wire-q-history" inkscape:label="History query heads and intent → History query input"><title>History query heads and intent → History query input</title>
+<path d="M504 1061L554 1061" stroke="#694699" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-694699)" />
+</g>
+<circle cx="504" cy="757" r="5.8" fill="#694699" stroke="none" stroke-width="0"/>
+<path d="M469 312H484" stroke="#145E9F" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-p-dense" inkscape:label="mCTRL paper vectors → Dense candidate input"><title>mCTRL paper vectors → Dense candidate input</title>
+<path d="M484 312L554 312" stroke="#145E9F" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<path d="M492 678C492 663 516 663 516 678" stroke="#FFFFFF" stroke-width="11.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-p-lexical" inkscape:label="Paper title and abstract → BM25 candidate input"><title>Paper title and abstract → BM25 candidate input</title>
+<path d="M484 312V678H492C492 663 516 663 516 678L554 678" stroke="#145E9F" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<circle cx="484" cy="312" r="5.8" fill="#145E9F" stroke="none" stroke-width="0"/>
+<g id="wire-h-history" inkscape:label="Backed-off role profiles → Historical candidate input"><title>Backed-off role profiles → Historical candidate input</title>
+<path d="M469 1140L554 1140" stroke="#007165" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+</g>
+<g id="stage3" inkscape:label="3 • Reliability-aware fusion" data-part="stage3">
+<g id="header-fusion" inkscape:label="Reliability-aware fusion" data-part="header-fusion">
+<rect x="998" y="12" width="516" height="79" rx="14" fill="#985211" stroke="none" stroke-width="0" />
+<circle cx="1040" cy="51.5" r="23.5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text id="tx-51" x="1040" y="62" text-anchor="middle" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#985211" >3</text>
+<text id="tx-52" x="1078" y="63" text-anchor="start" font-size="36" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >Reliability-aware fusion</text>
+</g>
+<g id="candidate-union" inkscape:label="Union, rescoring, and calibration" data-part="candidate-union">
+<rect x="998" y="112" width="516" height="205" rx="15" fill="#F4F7FA" stroke="#173754" stroke-width="2.5" />
+<g id="icon-deduplicate" inkscape:label="pool" data-part="icon-deduplicate">
+<g transform="translate(1019,133) scale(0.9125)">
+<rect x="4" y="6" width="29" height="28" rx="4" fill="#FFFFFF" stroke="#173754" stroke-width="3.2" />
+<rect x="4" y="46" width="29" height="28" rx="4" fill="#FFFFFF" stroke="#173754" stroke-width="3.2" />
+<path d="M11 15L25 15" stroke="#173754" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M11 24L22 24" stroke="#173754" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M11 55L25 55" stroke="#173754" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M11 64L22 64" stroke="#173754" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M34 20H41V60H34" stroke="#173754" stroke-width="3.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M41 40H53" stroke="#173754" stroke-width="3.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="53" y="17" width="24" height="46" rx="4" fill="#DAE8F5" stroke="#173754" stroke-width="3.2" />
+<path d="M59 27L70 27" stroke="#173754" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59 35L70 35" stroke="#173754" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59 43L70 43" stroke="#173754" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59 51L68 51" stroke="#173754" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-53" x="1111" y="163" text-anchor="start" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >Candidate union</text>
+<rect x="1372" y="132" width="120" height="44" rx="9" fill="#173754" stroke="none" stroke-width="0" />
+<text id="tx-54" x="1432" y="162" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >≤ 100</text>
+<text id="tx-55" x="1111" y="202" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Deduplicate by paper ID</text>
+<path d="M1020 223L1492 223" stroke="#CAD7E1" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="icon-calibration" inkscape:label="sliders" data-part="icon-calibration">
+<g transform="translate(1027,239) scale(0.6875)">
+<path d="M6 15L74 15" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="27" cy="15" r="9" fill="#FFFFFF" stroke="#173754" stroke-width="4"/>
+<path d="M6 40L74 40" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="54" cy="40" r="9" fill="#FFFFFF" stroke="#173754" stroke-width="4"/>
+<path d="M6 65L74 65" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="35" cy="65" r="9" fill="#FFFFFF" stroke="#173754" stroke-width="4"/>
+</g>
+</g>
+<text id="tx-56" x="1102" y="260" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#122C45" >Rescore available channels</text>
+<text id="tx-57" x="1102" y="293" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >Apply calibrated scales</text>
+</g>
+<g id="list-merging" inkscape:label="Three retrieved lists enter the union" data-part="list-merging">
+<g id="wire-list-first" inkscape:label="Dense candidate IDs → Union, first list"><title>Dense candidate IDs → Union, first list</title>
+<path d="M924 186L998 186" stroke="#145E9F" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-list-second" inkscape:label="BM25 candidate IDs → Union, second list"><title>BM25 candidate IDs → Union, second list</title>
+<path d="M924 534H947V235L998 235" stroke="#145E9F" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-list-third" inkscape:label="History candidate IDs → Union, third list"><title>History candidate IDs → Union, third list</title>
+<path d="M924 918H972V283L998 283" stroke="#007165" stroke-width="3.8" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+</g>
+<g id="score-components" inkscape:label="Content base and historical residual" data-part="score-components">
+<path d="M1256 317V339" stroke="#223F5C" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-base" inkscape:label="Rescored dense and lexical similarities → Calibrated content base"><title>Rescored dense and lexical similarities → Calibrated content base</title>
+<path d="M1256 339H1123L1123 370" stroke="#145E9F" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-residual" inkscape:label="Covered historical similarities → Pool-centered historical residual"><title>Covered historical similarities → Pool-centered historical residual</title>
+<path d="M1256 339H1390L1390 370" stroke="#007165" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+<circle cx="1256" cy="339" r="5" fill="#173754" stroke="none" stroke-width="0"/>
+<rect x="998" y="370" width="250" height="173" rx="15" fill="#ECF5FC" stroke="#2C74AE" stroke-width="2.4" />
+<rect x="1264" y="370" width="250" height="173" rx="15" fill="#EAF7F4" stroke="#138477" stroke-width="2.4" />
+<text id="tx-58" x="1123" y="414" text-anchor="middle" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Content score</text>
+<text id="tx-59" x="1389" y="414" text-anchor="middle" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >History residual</text>
+<text id="tx-60" x="1123" y="456" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Lexical + dense</text>
+<text id="tx-61" x="1389" y="456" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Pool-centered</text>
+<text x="1123" y="507" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="41" fill="#145E9F" xml:space="preserve"><tspan font-style="italic" font-size="41" fill="#145E9F">s</tspan><tspan font-style="normal" font-size="28.29" baseline-shift="sub" fill="#145E9F">base</tspan></text>
+<text x="1389" y="507" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="40" fill="#007165" xml:space="preserve"><tspan font-style="normal" font-size="40" fill="#007165">Δ</tspan><tspan font-style="italic" font-size="27.599999999999998" baseline-shift="sub" fill="#007165">H</tspan></text>
+</g>
+<g id="reliability" inkscape:label="Gate depends on query intent, paper age, and historical support" data-part="reliability">
+<rect x="1048" y="582" width="416" height="266" rx="15" fill="#FFF4DD" stroke="#BA711E" stroke-width="2.8" />
+<g id="icon-reliability" inkscape:label="gate" data-part="icon-reliability">
+<g transform="translate(1066,594) scale(0.8125)">
+<path d="M10 64A34 34 0 1 1 70 64L60 58A23 23 0 1 0 20 58Z" stroke="#985211" stroke-width="3.4" fill="#FFDDA6" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M8.615134962259933 37.802439185626724L14.321474060030855 39.65654115187641" stroke="#985211" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M20.603086674348383 21.30243918562674L24.129798188103223 26.15654115187642" stroke="#985211" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M39.99999999999999 15L39.99999999999999 21" stroke="#985211" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M59.39691332565163 21.30243918562675L55.87020181189679 26.156541151876432" stroke="#985211" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M71.38486503774007 37.802439185626724L65.67852593996915 39.65654115187641" stroke="#985211" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M37 46L58 30L44 52Z" stroke="#985211" stroke-width="1.8" fill="#985211" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="40" cy="49" r="6" fill="#FFFFFF" stroke="#985211" stroke-width="3.5"/>
+</g>
+</g>
+<text id="tx-62" x="1143" y="635" text-anchor="start" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#985211" >Learned reliability gate</text>
+<path d="M1070 664L1442 664" stroke="#E1BD83" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="1088" cy="704" r="16" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-63" x="1088" y="710.88" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-64" x="1121" y="712" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Calibrated intent</text>
+<rect x="1072" y="733" width="32" height="32" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.25" />
+<text id="tx-65" x="1088" y="755.88" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#145E9F" font-style="italic">p</text>
+<text id="tx-66" x="1121" y="757" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Candidate age</text>
+<rect x="1070" y="781" width="36" height="32" rx="9" fill="#EAF7F4" stroke="#007165" stroke-width="2.25" />
+<text id="tx-67" x="1088" y="803.88" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#007165" font-style="italic">H</text>
+<text id="tx-68" x="1121" y="795" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Mass, coverage and</text>
+<text id="tx-69" x="1121" y="824" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >role consistency</text>
+</g>
+<g id="fusion-signals" inkscape:label="Only the history residual is scaled by the gate" data-part="fusion-signals">
+<g id="wire-base-to-fusion" inkscape:label="Content base → Fused score"><title>Content base → Fused score</title>
+<path d="M1123 543V562H1022L1022 912" stroke="#145E9F" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-residual-to-fusion" inkscape:label="History residual → Fused score"><title>History residual → Fused score</title>
+<path d="M1389 543V562H1490L1490 912" stroke="#007165" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+<g id="wire-gate-to-fusion" inkscape:label="Candidate-specific gate → Historical weight in the fused score"><title>Candidate-specific gate → Historical weight in the fused score</title>
+<path d="M1256 848L1256 912" stroke="#985211" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-985211)" />
+</g>
+<text x="1307" y="884" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="34" fill="#985211" xml:space="preserve"><tspan font-style="italic" font-size="34" fill="#985211">g</tspan><tspan font-style="italic" font-size="23.459999999999997" baseline-shift="sub" fill="#985211">q,p</tspan></text>
+</g>
+<g id="fused" inkscape:label="Add a gated residual to the content score" data-part="fused">
+<rect x="998" y="912" width="516" height="154" rx="15" fill="#F4F7FA" stroke="#173754" stroke-width="2.8" />
+<text x="1256" y="973" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="46" fill="#173754" xml:space="preserve"><tspan font-style="italic" font-size="46" fill="#173754">s</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#173754">F</tspan><tspan font-style="normal" font-size="46" fill="#173754"> = </tspan><tspan font-style="italic" font-size="46" fill="#145E9F">s</tspan><tspan font-style="normal" font-size="31.74" baseline-shift="sub" fill="#145E9F">base</tspan><tspan font-style="normal" font-size="46" fill="#173754"> + </tspan><tspan font-style="italic" font-size="46" fill="#985211">g</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#985211">q,p</tspan><tspan font-style="normal" font-size="46" fill="#007165"> Δ</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#007165">H</tspan></text>
+<text id="tx-70" x="1256" y="1035" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >No usable history → content score only</text>
+</g>
+<g id="wire-sort-by-fusion" inkscape:label="Fused score → Sort by fused score"><title>Fused score → Sort by fused score</title>
+<path d="M1256 1066L1256 1107" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-173754)" />
+</g>
+<g id="first-stage-ranking" inkscape:label="Order candidate IDs and retain the tail" data-part="first-stage-ranking">
+<rect x="998" y="1107" width="516" height="153" rx="15" fill="#F4F7FA" stroke="#173754" stroke-width="2.6" />
+<g id="icon-order" inkscape:label="sort" data-part="icon-order">
+<g transform="translate(1018,1145) scale(0.9125)">
+<path d="M16 8V70M4 56L16 70L28 56" stroke="#173754" stroke-width="4.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="34" y="11" width="42" height="9" rx="3" fill="#173754" stroke="none" stroke-width="0" />
+<rect x="34" y="31" width="32" height="9" rx="3" fill="#173754" stroke="none" stroke-width="0" />
+<rect x="34" y="51" width="22" height="9" rx="3" fill="#173754" stroke="none" stroke-width="0" />
+</g>
+</g>
+<text id="tx-71" x="1107" y="1150" text-anchor="start" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >Top 30 papers</text>
+<text id="tx-72" x="1107" y="1185" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >IDs and fused scores</text>
+<path d="M1108 1200L1491 1200" stroke="#CAD7E1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text id="tx-73" x="1107" y="1239" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#364F63" >Remaining papers</text>
+</g>
+</g>
+<g id="stage4" inkscape:label="4 • Evidence reranking" data-part="stage4">
+<g id="header-reranking" inkscape:label="Evidence reranking" data-part="header-reranking">
+<rect x="1588" y="12" width="476" height="79" rx="14" fill="#173754" stroke="none" stroke-width="0" />
+<circle cx="1630" cy="51.5" r="23.5" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text id="tx-74" x="1630" y="62" text-anchor="middle" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >4</text>
+<text id="tx-75" x="1668" y="63" text-anchor="start" font-size="36" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >Evidence reranking</text>
+</g>
+<g id="selection" inkscape:label="Select textual evidence using the query and candidate IDs" data-part="selection">
+<rect x="1588" y="112" width="476" height="102" rx="15" fill="#F4F7FA" stroke="#173754" stroke-width="2.5" />
+<circle cx="2022" cy="163" r="20" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-76" x="2022" y="171.6" text-anchor="middle" font-size="28.799999999999997" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-77" x="1612" y="155" text-anchor="start" font-size="31" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >Select evidence</text>
+<text id="tx-78" x="1612" y="190" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#364F63" >For each of the top 30 papers</text>
+<path d="M1826 214V236" stroke="#173754" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-text-selection" inkscape:label="Query and selected candidate IDs → Native-text selection"><title>Query and selected candidate IDs → Native-text selection</title>
+<path d="M1826 236H1703L1703 265" stroke="#145E9F" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-passage-selection" inkscape:label="Query and selected candidate IDs → Historical passage selection"><title>Query and selected candidate IDs → Historical passage selection</title>
+<path d="M1826 236H1949L1949 265" stroke="#007165" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" />
+</g>
+<circle cx="1826" cy="236" r="5" fill="#173754" stroke="none" stroke-width="0"/>
+<rect x="1588" y="265" width="230" height="272" rx="15" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.4" />
+<rect x="1834" y="265" width="230" height="272" rx="15" fill="#EAF7F4" stroke="#007165" stroke-width="2.4" />
+<g id="icon-extract-title" inkscape:label="native" data-part="icon-extract-title">
+<g transform="translate(1669,281) scale(0.8125)">
+<rect x="12" y="5" width="54" height="70" rx="5" fill="#FFFFFF" stroke="#145E9F" stroke-width="3.2" />
+<rect x="21" y="16" width="35" height="7" rx="1" fill="#145E9F" stroke="#145E9F" stroke-width="0.6" />
+<path d="M21 33L56 33" stroke="#145E9F" stroke-width="2.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="20" y="40" width="38" height="8" rx="1" fill="#ADDAFA" stroke="none" stroke-width="0" />
+<path d="M22 44L54 44" stroke="#145E9F" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M21 56L57 56" stroke="#145E9F" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M21 65L46 65" stroke="#145E9F" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<g id="icon-extract-citing" inkscape:label="excerpt" data-part="icon-extract-citing">
+<g transform="translate(1916,281) scale(0.8125)">
+<path d="M11 5H57Q64 5 64 12V38Q64 45 57 45H28L15 56V45H11Q4 45 4 38V12Q4 5 11 5Z" stroke="#007165" stroke-width="3.4" fill="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 33H69Q76 33 76 40V58Q76 65 69 65H66V75L53 65H32Q25 65 25 58V40Q25 33 32 33Z" stroke="#007165" stroke-width="3.4" fill="#BCEADA" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M14 16L51 16" stroke="#007165" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M14 25L38 25" stroke="#007165" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M38 44h7v6q0 5 -6 7" stroke="#007165" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M52 44h7v6q0 5 -6 7" stroke="#007165" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<rect x="1606" y="283" width="30" height="30" rx="6" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.25" />
+<text id="tx-79" x="1621" y="304.45" text-anchor="middle" font-size="21.599999999999998" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#145E9F" font-style="italic">p</text>
+<rect x="1850" y="283" width="34" height="30" rx="9" fill="#EAF7F4" stroke="#007165" stroke-width="2.25" />
+<text id="tx-80" x="1867" y="304.45" text-anchor="middle" font-size="21.599999999999998" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#007165" font-style="italic">H</text>
+<text id="tx-81" x="1703" y="382" text-anchor="middle" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Native text</text>
+<text id="tx-82" x="1949" y="382" text-anchor="middle" font-size="30" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Citing text</text>
+<text id="tx-83" x="1703" y="424" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Title and up to</text>
+<text id="tx-84" x="1703" y="456" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >two abstract</text>
+<text id="tx-85" x="1703" y="488" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >sentences</text>
+<text id="tx-86" x="1949" y="424" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Up to two</text>
+<text id="tx-87" x="1949" y="456" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >passages from</text>
+<text id="tx-88" x="1949" y="488" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >distinct sources</text>
+<text id="tx-89" x="1703" y="520" text-anchor="middle" font-size="26" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#145E9F" >Term overlap</text>
+<text id="tx-90" x="1949" y="521" text-anchor="middle" font-size="26" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Role alignment</text>
+</g>
+<g id="rerank-query" inkscape:label="Reused query with the dominant role" data-part="rerank-query">
+<rect x="1646" y="568" width="360" height="92" rx="15" fill="#F5F0FB" stroke="#694699" stroke-width="2.4" />
+<circle cx="1680" cy="614" r="17" fill="#F5F0FB" stroke="#694699" stroke-width="2.25"/>
+<text id="tx-91" x="1680" y="621.31" text-anchor="middle" font-size="28" font-family="Liberation Serif, Times New Roman, serif" font-weight="700" fill="#694699" font-style="italic">q</text>
+<text id="tx-92" x="1712" y="607" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#694699" >Masked window</text>
+<text id="tx-93" x="1712" y="639" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >+ dominant role</text>
+</g>
+<g id="encoder-inputs" inkscape:label="Three textual inputs to the SciBERT cross-encoder" data-part="encoder-inputs">
+<g id="wire-native-to-encoder" inkscape:label="Native text → Cross-encoder"><title>Native text → Cross-encoder</title>
+<path d="M1615 537L1615 703" stroke="#145E9F" stroke-width="3.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-145E9F)" />
+</g>
+<g id="wire-prior-to-encoder" inkscape:label="Optional distinct-source passages → Cross-encoder"><title>Optional distinct-source passages → Cross-encoder</title>
+<path d="M2036 537L2036 703" stroke="#007165" stroke-width="3.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-007165)" stroke-dasharray="9 7"/>
+</g>
+<g id="wire-query-to-encoder" inkscape:label="Masked query and dominant role → Cross-encoder"><title>Masked query and dominant role → Cross-encoder</title>
+<path d="M1826 660L1826 703" stroke="#694699" stroke-width="3.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-694699)" />
+</g>
+</g>
+<g id="cross-encoder" inkscape:label="Joint encoding of the query and selected evidence" data-part="cross-encoder">
+<rect x="1588" y="703" width="476" height="145" rx="15" fill="#F4F7FA" stroke="#173754" stroke-width="2.6" />
+<g id="icon-pair-tokens" inkscape:label="tokens" data-part="icon-pair-tokens">
+<g transform="translate(1608,737) scale(0.9625)">
+<rect x="4" y="7" width="14" height="13" rx="3" fill="#E6D7F6" stroke="#694699" stroke-width="2.3" />
+<rect x="4" y="60" width="14" height="13" rx="3" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.3" />
+<path d="M11 27L11 53" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 33l5 -6l5 6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M6 47l5 6l5 -6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="23" y="7" width="14" height="13" rx="3" fill="#E6D7F6" stroke="#694699" stroke-width="2.3" />
+<rect x="23" y="60" width="14" height="13" rx="3" fill="#ECF5FC" stroke="#145E9F" stroke-width="2.3" />
+<path d="M30 27L30 53" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M25 33l5 -6l5 6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M25 47l5 6l5 -6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="42" y="7" width="14" height="13" rx="3" fill="#E6D7F6" stroke="#694699" stroke-width="2.3" />
+<rect x="42" y="60" width="14" height="13" rx="3" fill="#EAF7F4" stroke="#007165" stroke-width="2.3" />
+<path d="M49 27L49 53" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 33l5 -6l5 6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 47l5 6l5 -6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="61" y="7" width="14" height="13" rx="3" fill="#E6D7F6" stroke="#694699" stroke-width="2.3" />
+<rect x="61" y="60" width="14" height="13" rx="3" fill="#EAF7F4" stroke="#007165" stroke-width="2.3" />
+<path d="M68 27L68 53" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M63 33l5 -6l5 6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M63 47l5 6l5 -6" stroke="#173754" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</g>
+<text id="tx-94" x="1703" y="760" text-anchor="start" font-size="31" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >SciBERT cross-encoder</text>
+<text id="tx-95" x="1703" y="800" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Joint query–text encoding</text>
+</g>
+<g id="wire-rerank-logit" inkscape:label="SciBERT logit → Residual score"><title>SciBERT logit → Residual score</title>
+<path d="M1826 848L1826 912" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-173754)" />
+</g>
+<text x="1867" y="883" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="33" fill="#173754" xml:space="preserve"><tspan font-style="italic" font-size="33" fill="#173754">z</tspan><tspan font-style="italic" font-size="22.77" baseline-shift="sub" fill="#173754">ψ</tspan></text>
+<g id="residual-sum" inkscape:label="Top-30 residual score" data-part="residual-sum">
+<rect x="1588" y="912" width="476" height="154" rx="15" fill="#ECF5FC" stroke="#173754" stroke-width="2.8" />
+<text x="1826" y="975" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="46" fill="#173754" xml:space="preserve"><tspan font-style="italic" font-size="46" fill="#173754">s</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#173754">R</tspan><tspan font-style="normal" font-size="46" fill="#173754"> = </tspan><tspan font-style="italic" font-size="46" fill="#173754">s</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#173754">F</tspan><tspan font-style="normal" font-size="46" fill="#173754"> + </tspan><tspan font-style="italic" font-size="46" fill="#173754">ηz</tspan><tspan font-style="italic" font-size="31.74" baseline-shift="sub" fill="#173754">ψ</tspan></text>
+<text id="tx-96" x="1826" y="1035" text-anchor="middle" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#173754" >Reorder the top 30</text>
+</g>
+<g id="result" inkscape:label="Append the untouched tail" data-part="result">
+<rect x="1588" y="1107" width="476" height="153" rx="15" fill="#EAF7F4" stroke="#007165" stroke-width="2.6" />
+<g id="icon-final-order" inkscape:label="rank" data-part="icon-final-order">
+<g transform="translate(1607,1137) scale(0.9625)">
+<circle cx="14" cy="14" r="11" fill="#007165" stroke="none" stroke-width="0"/>
+<text id="tx-97" x="14" y="20.4" text-anchor="middle" font-size="18" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >1</text>
+<rect x="32" y="9" width="45" height="10" rx="4" fill="#007165" stroke="none" stroke-width="0" />
+<circle cx="14" cy="40" r="11" fill="#007165" stroke="none" stroke-width="0"/>
+<text id="tx-98" x="14" y="46.4" text-anchor="middle" font-size="18" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >2</text>
+<rect x="32" y="35" width="37" height="10" rx="4" fill="#3D998C" stroke="none" stroke-width="0" />
+<circle cx="14" cy="66" r="11" fill="#007165" stroke="none" stroke-width="0"/>
+<text id="tx-99" x="14" y="72.4" text-anchor="middle" font-size="18" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#FFFFFF" >3</text>
+<rect x="32" y="61" width="29" height="10" rx="4" fill="#89C9BE" stroke="none" stroke-width="0" />
+</g>
+</g>
+<text id="tx-100" x="1703" y="1156" text-anchor="start" font-size="33" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="700" fill="#007165" >Ranked citations</text>
+<text id="tx-101" x="1703" y="1195" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >Append ranks 31 onward</text>
+<text id="tx-102" x="1703" y="1231" text-anchor="start" font-size="28" font-family="Carlito, Calibri, Arial, sans-serif" font-weight="400" fill="#122C45" >in their original order</text>
+</g>
+<g id="wire-reranked-to-output" inkscape:label="New top-30 order → Final ranking"><title>New top-30 order → Final ranking</title>
+<path d="M1826 1066L1826 1107" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-173754)" />
+</g>
+<g id="handoff" inkscape:label="Top-30 ID path, fused-score skip connection, and unchanged tail" data-part="handoff">
+<path d="M1514 1165H1545V972" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="wire-top-ids" inkscape:label="Top-30 candidate IDs → Query-guided text selection"><title>Top-30 candidate IDs → Query-guided text selection</title>
+<path d="M1545 972V163L1588 163" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-173754)" />
+</g>
+<g id="wire-score-skip" inkscape:label="Top-30 fused scores → Residual score"><title>Top-30 fused scores → Residual score</title>
+<path d="M1545 972L1588 972" stroke="#173754" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-173754)" />
+</g>
+<circle cx="1545" cy="972" r="5.7" fill="#173754" stroke="none" stroke-width="0"/>
+<text x="1567" y="949" text-anchor="middle" font-family="Liberation Serif, Times New Roman, serif" font-size="30" fill="#173754" xml:space="preserve"><tspan font-style="italic" font-size="30" fill="#173754">s</tspan><tspan font-style="italic" font-size="20.7" baseline-shift="sub" fill="#173754">F</tspan></text>
+<g id="wire-tail" inkscape:label="Lower-ranked candidates → Final ranking with unchanged tail"><title>Lower-ranked candidates → Final ranking with unchanged tail</title>
+<path d="M1514 1227L1588 1227" stroke="#364F63" stroke-width="3.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-364F63)" />
+</g>
+</g>
+</g>
+</svg>

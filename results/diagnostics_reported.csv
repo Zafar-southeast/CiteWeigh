@@ -1,0 +1,25 @@
+dataset,test_year,group,slice,n_queries,MRR10_content,MRR10_citeweigh,R10_content,R10_citeweigh,provenance
+ACL-OCL,2021,prior_sources,0,386,0.4056,0.3961,0.5363,0.5337,manuscript table; ACL-OCL corroborated by saved notebook console
+ACL-OCL,2021,prior_sources,1-5,201,0.2877,0.3055,0.4577,0.4627,manuscript table; ACL-OCL corroborated by saved notebook console
+ACL-OCL,2021,prior_sources,>5,913,0.2852,0.3865,0.4425,0.54,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,prior_sources,0,515,0.3809,0.3738,0.5379,0.5456,manuscript table; original locked export incomplete
+RefSeer,2013,prior_sources,1-5,559,0.2679,0.296,0.4669,0.4902,manuscript table; original locked export incomplete
+RefSeer,2013,prior_sources,>5,426,0.2947,0.3934,0.4601,0.5822,manuscript table; original locked export incomplete
+ACL-OCL,2021,age_and_history,"1-2y, Hist =0",372,0.4098,0.4,0.5403,0.5376,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,age_and_history,"1-2y, Hist =0",159,0.3647,0.3614,0.522,0.5409,manuscript table; original locked export incomplete
+ACL-OCL,2021,age_and_history,"1-2y, Hist >= 1",445,0.2395,0.3069,0.3933,0.4225,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,age_and_history,"1-2y, Hist >= 1",34,0.2574,0.2996,0.5588,0.5882,manuscript table; original locked export incomplete
+ACL-OCL,2021,age_and_history,">2y, Hist =0",14,0.2929,0.2937,0.4286,0.4286,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,age_and_history,">2y, Hist =0",356,0.3881,0.3793,0.5449,0.5478,manuscript table; original locked export incomplete
+ACL-OCL,2021,age_and_history,">2y, Hist >= 1",669,0.3163,0.4151,0.4798,0.5949,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,age_and_history,">2y, Hist >= 1",951,0.2803,0.3395,0.4606,0.5279,manuscript table; original locked export incomplete
+ACL-OCL,2021,predicted_intent,Background,554,0.2709,0.3279,0.4422,0.4964,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,predicted_intent,Background,1076,0.3023,0.3377,0.4898,0.5297,manuscript table; original locked export incomplete
+ACL-OCL,2021,predicted_intent,Comparison,80,0.2946,0.3357,0.4625,0.4625,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,predicted_intent,Comparison,54,0.3259,0.3266,0.4444,0.5,manuscript table; original locked export incomplete
+ACL-OCL,2021,predicted_intent,Method,866,0.3477,0.4142,0.4861,0.5543,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,predicted_intent,Method,370,0.3474,0.3906,0.4946,0.5568,manuscript table; original locked export incomplete
+ACL-OCL,2021,title_cue,No cue match,417,0.1644,0.2101,0.2806,0.3285,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,title_cue,No cue match,831,0.2028,0.2373,0.3718,0.4188,manuscript table; original locked export incomplete
+ACL-OCL,2021,title_cue,Cue match,1083,0.375,0.4428,0.5411,0.6048,manuscript table; ACL-OCL corroborated by saved notebook console
+RefSeer,2013,title_cue,Cue match,669,0.4528,0.4908,0.6353,0.6801,manuscript table; original locked export incomplete

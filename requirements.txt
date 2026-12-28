@@ -1,0 +1,15 @@
+# Main notebook packages; the original Colab runs did not record a full lockfile.
+# Choose a CUDA-compatible PyTorch build for your runtime.
+torch
+transformers
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+tqdm
+huggingface_hub
+gdown
+# Baselines (SPECTER2's specific environment is in its runner).
+rank_bm25
+adapters
